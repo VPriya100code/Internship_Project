@@ -7,7 +7,7 @@
 
 ## 🚀 Live Demo
 🔗 [Play Quiz Galaxy here](https://vpriya100code.github.io/Quiz_Galaxy/)
-
+🔗 [Deployed in Netlify too!](https://quizgalaxy.netlify.app/)
 ---
 ## 📸 Screenshots
 ### 🔑 Login Page
